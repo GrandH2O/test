@@ -1,0 +1,47 @@
+{
+  "format": "mnemonpack",
+  "version": 1,
+  "scope": "full",
+  "exportedAt": "2026-12-30T08:37:29.951Z",
+  "source": {
+    "plugin": "dsh-mnemon",
+    "pluginVersion": "1.0.10"
+  },
+  "components": [
+    "runtime",
+    "documents",
+    "memory-spaces"
+  ],
+  "summary": [
+    {
+      "component": "runtime",
+      "files": 3,
+      "bytes": 36,
+      "items": 0
+    },
+    {
+      "component": "documents",
+      "files": 1,
+      "bytes": 38,
+      "items": 0
+    },
+    {
+      "component": "memory-spaces",
+      "files": 1,
+      "bytes": 35,
+      "items": 0
+    }
+  ],
+  "sync": {
+    "channel": "git",
+    "branch": "mnemon-sync",
+    "subdir": "mnemon/",
+    "pushedAt": "2026-12-30T08:37:29.951Z",
+    "machine": {
+      "id": "de7b62aa-bf54-45ee-bbfb-75bb87832207",
+      "label": "tytdeMacBook-Pro.local",
+      "createdAt": "2026-12-30T08:35:11.665Z"
+    },
+    "tombstones": []
+  }
+}
